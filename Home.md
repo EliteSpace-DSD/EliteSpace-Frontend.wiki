@@ -2,11 +2,11 @@
 
 ## 📌 Project Overview
 
-EliteSpace is a tenant experience platform designed for residential communities. This application streamlines tasks like lease management, guest access, package pickup, and tenant support through a modern web interface.
+EliteSpace is a smart apartment tenant platform designed for residential communities. This mobile friendly web application streamlines tasks like lease management, guest access, package pickup, and tenant support through a modern web interface.
 
 ## 🚀 Purpose
 
-This project was built as part of the [insert cohort name] cohort to explore real-world product development in a collaborative team setting. Our focus was to deliver a polished MVP while learning and applying best practices in engineering, product, and design.
+This project was built as part of the Dallas Software Developers cohort to explore real-world product development in a collaborative team setting. Our focus was to deliver a polished MVP while learning and applying best practices in engineering, product, and design.
 
 ## 🎯 MVP Features
 🔒 Tenant authentication (register, login, forgot password, reset password) <br>
